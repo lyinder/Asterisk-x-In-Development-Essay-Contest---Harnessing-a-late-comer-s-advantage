@@ -1,0 +1,36 @@
+scope,param,value,notes
+TZ,name,Tanzania,
+TZ,currency,TZS,
+TZ,fx_per_usd,2681,Pricing brief Dec 2026
+TZ,fx_test_pct,2,Exchange-rate test: plus and minus this percentage
+TZ,virtual_card_fx,1.05?,"No FX % published for M-Pesa virtual Visa, M-Pesa Global Payment, Mixx by Yas or Airtel Money Global Pay; MTN MoMo's 5% used. Vodacom 2022 documents conflict on card life (T&C: number lasts 30 days; customer guide: 1 year), so recurring billing unconfirmed"
+TZ,bank_card_fx,1.04,"NMB tariff extract (June 2026, PDF read): 3% FX markup on debit card ATM/POS/online + 1% on international POS and e-commerce. Use 1.03 if not additive. CRDB 2026 disclosure has no card FX line"
+TZ,data_bundle_per_gb,2100,Typical 1GB 7-day bundle; TCRA bundle average TZS 2.07/MB (Q3 2026)
+TZ,data_out_of_bundle_per_gb,9350,"TCRA: TZS 9.35/MB, same at Airtel, Yas and Vodacom (2026)"
+TZ,whatsapp,available,
+TZ,network_charge_per_ussd_tool,0?,"Only owner-side rates found (TZS 30–75 per 20 s, free to user on toll-free codes); no user-paid rate and no M-Kilimo cost statement"
+UG,name,Uganda,
+UG,currency,UGX,
+UG,fx_per_usd,4320,Pricing brief Dec 2026
+UG,fx_test_pct,5,Exchange-rate test: plus and minus this percentage
+UG,virtual_card_fx,1.05,"MTN official: 5% forex markup, UGX 1,000 one-off issuance fee (not modelled); recurring payments allowed"
+UG,bank_card_fx,1.079,"Centenary tariff guide (1 Feb 2026, archived copy read): 2.5% + 5% forex on online international payments; 15% excise on transaction charges, so 2.875% + 5% = 7.875%. Stanbic 4% (not rechecked) as cheaper-bank lower bound"
+UG,data_bundle_per_gb,3250,"MTN and Airtel 2GB for UGX 6,500 (Pulse Uganda, Sep 2026)"
+UG,data_out_of_bundle_per_gb,14470?,"Not confirmed: no 2026 pay-as-you-go rate from MTN, Airtel or UCC. Placeholder applies Tanzania's ratio (9350/2100). One undated source says UGX 49/MB (≈49,000/GB, 3.4x higher): treat out-of-bundle results for Uganda as provisional"
+UG,whatsapp,available,Confirmed not blocked (Dec 2026); was blocked from 13 Jan 2026
+UG,network_charge_per_ussd_tool,0?,"Toll-free codes cost the user nothing (M-Omulimisa 8228 launched toll-free 2017; EzyAgric *163# free in 2022). If user-paid: MTN/Airtel UGX 35 per 20 s (Africa's Talking), so 3 h/month = UGX 18,900 as a high test"
+ALL,vat_case,1.18,Run both 1.18 and 1.00 (flip table)
+ALL,text_mb_per_hour,3,Brief: 1–5 MB per hour
+ALL,voice_mb_per_hour,90,Brief: 60–120 MB per hour
+ALL,data_case,bundle,bundle or out_of_bundle
+ALL,budget_includes_data,N,N: budget limits tool spending only; data is still in the all-in cost
+ALL,chatbot_factor_sw,0.89,IrokoBench GPT-4o Swahili/English 77.4/87.4
+ALL,chatbot_factor_lg,0.60,IrokoBench GPT-4o Luganda/English 52.8/87.4
+ALL,chatbot_factor_en,1.00,
+ALL,chatbot_factor_nyn,0.52?,No per-chatbot Runyankore score. Inference: Luganda 0.60 x Sunflower's Runyankore/Luganda chrF ratio (53.5/60.8 = 0.88)
+ALL,partial_language_factor,0.5?,Extra factor when a tool's support for the language is only partial
+ALL,english_fallback_factor,0.6?,Non-chatbot tool used through English by an owner whose main language it lacks
+ALL,heavy_use_free_factor,0.5?,Coverage multiplier for free tiers when free limits bind
+ALL,max_tools,3,
+ALL,score_tolerance,0.1,Score points within which sets count as tied: language factors from whole-number benchmark scores are only accurate to about ±0.01. 0 = spec's strict rule
+ALL,budget_tests_usd,0;5;10;20,

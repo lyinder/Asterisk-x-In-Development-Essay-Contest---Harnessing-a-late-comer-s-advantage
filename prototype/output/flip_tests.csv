@@ -1,0 +1,65 @@
+business,country,change,value,flipped,new_set,cost_local,cost_usd,tasks_covered
+Small trader,Tanzania,Budget,$0,same,ChatGPT Free? / Gemini Free? + WhatsApp Business app,126,0.05,0.669
+Small trader,Tanzania,Budget,$5,same,ChatGPT Free? / Gemini Free? + WhatsApp Business app,126,0.05,0.669
+Small trader,Tanzania,Budget,$10,same,ChatGPT Free? / Gemini Free? + WhatsApp Business app,126,0.05,0.669
+Small trader,Tanzania,Budget,$20,same,ChatGPT Free? / Gemini Free? + WhatsApp Business app,126,0.05,0.669
+Small trader,Tanzania,Card access,none,same,ChatGPT Free? / Gemini Free? + WhatsApp Business app,126,0.05,0.669
+Small trader,Tanzania,Card access,bank,same,ChatGPT Free? / Gemini Free? + WhatsApp Business app,126,0.05,0.669
+Small trader,Tanzania,Phone,basic,yes,M-Kilimo?,0,0.00,0.091
+Small trader,Tanzania,Language,Luganda,yes,WhatsApp Business app,126,0.05,0.409
+Small trader,Tanzania,Language,Runyankore,yes,WhatsApp Business app,126,0.05,0.409
+Small trader,Tanzania,Language,English,same,ChatGPT Free / Gemini Free / Copilot (free) + WhatsApp Business app,126,0.05,0.682
+Small trader,Tanzania,WhatsApp access,blocked,yes,ChatGPT Free?,126,0.05,0.524
+Small trader,Tanzania,VAT case,x1.00,same,ChatGPT Free? / Gemini Free? + WhatsApp Business app,126,0.05,0.669
+Small trader,Tanzania,Exchange rate,+2%,same,ChatGPT Free? / Gemini Free? + WhatsApp Business app,126,0.05,0.669
+Small trader,Tanzania,Exchange rate,-2%,same,ChatGPT Free? / Gemini Free? + WhatsApp Business app,126,0.05,0.669
+Small trader,Tanzania,Data price,out-of-bundle,same,ChatGPT Free? / Gemini Free? + WhatsApp Business app,561,0.21,0.669
+Small trader,Tanzania,Heavy use,yes,yes,ChatGPT Go? + WhatsApp Business app,14626,5.46,0.669
+Small trader,Uganda,Budget,$0,same,ChatGPT Free / Claude Free / Gemini Free / Copilot (free) + WhatsApp Business app + Sunbird / Sunflower,195,0.05,0.623
+Small trader,Uganda,Budget,$5,same,ChatGPT Free / Claude Free / Gemini Free / Copilot (free) + WhatsApp Business app + Sunbird / Sunflower,195,0.05,0.623
+Small trader,Uganda,Budget,$10,same,ChatGPT Free / Claude Free / Gemini Free / Copilot (free) + WhatsApp Business app + Sunbird / Sunflower,195,0.05,0.623
+Small trader,Uganda,Budget,$20,same,ChatGPT Free / Claude Free / Gemini Free / Copilot (free) + WhatsApp Business app + Sunbird / Sunflower,195,0.05,0.623
+Small trader,Uganda,Card access,none,same,ChatGPT Free / Claude Free / Gemini Free / Copilot (free) + WhatsApp Business app + Sunbird / Sunflower,195,0.05,0.623
+Small trader,Uganda,Card access,bank,same,ChatGPT Free / Claude Free / Gemini Free / Copilot (free) + WhatsApp Business app + Sunbird / Sunflower,195,0.05,0.623
+Small trader,Uganda,Phone,basic,yes,EzyAgric (USSD/SMS)?,0,0.00,0.077
+Small trader,Uganda,Language,Kiswahili,yes,ChatGPT Free? + WhatsApp Business app,195,0.05,0.714
+Small trader,Uganda,Language,Runyankore,same,ChatGPT Free / Claude Free / Gemini Free / Copilot (free) + WhatsApp Business app + Sunbird / Sunflower,195,0.05,0.602
+Small trader,Uganda,Language,English,yes,ChatGPT Free / Gemini Free / Copilot (free) + WhatsApp Business app,195,0.05,0.731
+Small trader,Uganda,WhatsApp access,blocked,yes,ChatGPT Free / Gemini Free / Copilot (free) + Sunbird / Sunflower + EzyAgric (USSD/SMS)?,195,0.05,0.462
+Small trader,Uganda,VAT case,x1.00,same,ChatGPT Free / Claude Free / Gemini Free / Copilot (free) + WhatsApp Business app + Sunbird / Sunflower,195,0.05,0.623
+Small trader,Uganda,Exchange rate,+5%,same,ChatGPT Free / Claude Free / Gemini Free / Copilot (free) + WhatsApp Business app + Sunbird / Sunflower,195,0.04,0.623
+Small trader,Uganda,Exchange rate,-5%,same,ChatGPT Free / Claude Free / Gemini Free / Copilot (free) + WhatsApp Business app + Sunbird / Sunflower,195,0.05,0.623
+Small trader,Uganda,Data price,out-of-bundle,same,ChatGPT Free / Claude Free / Gemini Free / Copilot (free) + WhatsApp Business app + Sunbird / Sunflower,868,0.20,0.623
+Small trader,Uganda,Heavy use,yes,yes,WhatsApp Business app + Sunbird / Sunflower + EzyAgric (USSD/SMS)?,195,0.05,0.577
+Smallholder / agro-processor,Tanzania,Budget,$0,same,M-Kilimo?,0,0.00,0.312
+Smallholder / agro-processor,Tanzania,Budget,$5,same,M-Kilimo?,0,0.00,0.312
+Smallholder / agro-processor,Tanzania,Budget,$10,same,M-Kilimo?,0,0.00,0.312
+Smallholder / agro-processor,Tanzania,Budget,$20,same,M-Kilimo?,0,0.00,0.312
+Smallholder / agro-processor,Tanzania,Card access,virtual,same,M-Kilimo?,0,0.00,0.312
+Smallholder / agro-processor,Tanzania,Card access,bank,same,M-Kilimo?,0,0.00,0.312
+Smallholder / agro-processor,Tanzania,Phone,smartphone,yes,M-Kilimo? / ChatGPT Free? / Claude Free? / Gemini Free? + LimaBot?,567,0.21,0.688
+Smallholder / agro-processor,Tanzania,Language,Luganda,yes,nothing affordable,0,0.00,0.000
+Smallholder / agro-processor,Tanzania,Language,Runyankore,yes,nothing affordable,0,0.00,0.000
+Smallholder / agro-processor,Tanzania,Language,English,same,M-Kilimo?,0,0.00,0.312
+Smallholder / agro-processor,Tanzania,WhatsApp access,blocked,same,M-Kilimo?,0,0.00,0.312
+Smallholder / agro-processor,Tanzania,VAT case,x1.00,same,M-Kilimo?,0,0.00,0.312
+Smallholder / agro-processor,Tanzania,Exchange rate,+2%,same,M-Kilimo?,0,0.00,0.312
+Smallholder / agro-processor,Tanzania,Exchange rate,-2%,same,M-Kilimo?,0,0.00,0.312
+Smallholder / agro-processor,Tanzania,Data price,out-of-bundle,same,M-Kilimo?,0,0.00,0.312
+Smallholder / agro-processor,Tanzania,Heavy use,yes,same,M-Kilimo?,0,0.00,0.312
+Smallholder / agro-processor,Uganda,Budget,$0,same,EzyAgric (USSD/SMS)?,0,0.00,0.389
+Smallholder / agro-processor,Uganda,Budget,$5,yes,M-Omulimisa weather? + EzyAgric (USSD/SMS)?,4720,1.09,0.500
+Smallholder / agro-processor,Uganda,Budget,$10,yes,M-Omulimisa weather? + EzyAgric (USSD/SMS)?,4720,1.09,0.500
+Smallholder / agro-processor,Uganda,Budget,$20,yes,M-Omulimisa weather? + EzyAgric (USSD/SMS)?,4720,1.09,0.500
+Smallholder / agro-processor,Uganda,Card access,virtual,same,EzyAgric (USSD/SMS)?,0,0.00,0.389
+Smallholder / agro-processor,Uganda,Card access,bank,same,EzyAgric (USSD/SMS)?,0,0.00,0.389
+Smallholder / agro-processor,Uganda,Phone,smartphone,same,EzyAgric (USSD/SMS)?,0,0.00,0.389
+Smallholder / agro-processor,Uganda,Language,Kiswahili,yes,nothing affordable,0,0.00,0.000
+Smallholder / agro-processor,Uganda,Language,Luganda,same,EzyAgric (USSD/SMS)?,0,0.00,0.389
+Smallholder / agro-processor,Uganda,Language,English,yes,EzyAgric (USSD/SMS)? + Manya AI (SMS),0,0.00,0.556
+Smallholder / agro-processor,Uganda,WhatsApp access,blocked,same,EzyAgric (USSD/SMS)?,0,0.00,0.389
+Smallholder / agro-processor,Uganda,VAT case,x1.00,same,EzyAgric (USSD/SMS)?,0,0.00,0.389
+Smallholder / agro-processor,Uganda,Exchange rate,+5%,same,EzyAgric (USSD/SMS)?,0,0.00,0.389
+Smallholder / agro-processor,Uganda,Exchange rate,-5%,same,EzyAgric (USSD/SMS)?,0,0.00,0.389
+Smallholder / agro-processor,Uganda,Data price,out-of-bundle,same,EzyAgric (USSD/SMS)?,0,0.00,0.389
+Smallholder / agro-processor,Uganda,Heavy use,yes,same,EzyAgric (USSD/SMS)?,0,0.00,0.389

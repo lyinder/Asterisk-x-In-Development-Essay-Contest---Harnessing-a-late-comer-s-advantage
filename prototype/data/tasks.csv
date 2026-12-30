@@ -1,0 +1,10 @@
+task,label,covered_means
+T1,Reply to customers,"Drafts or sends replies to customer questions, ideally inside WhatsApp"
+T2,Keep records / bookkeeping,"Records sales and expenses, sums them, produces a simple monthly view"
+T3,Track stock,Tracks what is in stock and flags what to reorder
+T4,Check prices and markets,Gives current local prices or buyer and supplier information
+T5,Marketing posts,"Writes and designs posts, flyers or product photos"
+T6,Translate,Translates between English and the owner's or customer's language
+T7,Prepare documents,"Invoices, quotes, letters, export or EU-deforestation paperwork"
+T8,Farm advice,"Pest and disease diagnosis, planting and input advice"
+T9,Weather,Local forecasts and alerts

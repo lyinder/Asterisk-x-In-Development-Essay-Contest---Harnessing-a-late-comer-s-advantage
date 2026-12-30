@@ -1,0 +1,5 @@
+business,country,label,description,budget_local,phone,card,language,english_fallback,usage_hours,usage_type,heavy_use,T1,T2,T3,T4,T5,T6,T7,T8,T9,notes
+trader,TZ,Small trader,"Household goods shop, Dar es Salaam",15000,smartphone,virtual?,sw,N,20,text,N,3,3,2,2,1,0,0,0,0,Pays with M-Pesa; virtual card possible
+trader,UG,Small trader,"Household goods shop, Kampala",24000,smartphone,virtual?,lg,Y,20,text,N,3,3,2,2,1,2,0,0,0,Pays with MTN MoMo; virtual card possible
+smallholder,TZ,Smallholder / agro-processor,"Maize and beans, Mbeya",2000,basic,none,sw,N,3,voice,N,0,0,0,2,0,0,0,3,3,"Budget range TZS 0–2,000: top of range used; pays with airtime or M-Pesa"
+smallholder,UG,Smallholder / agro-processor,"Coffee, western Uganda",3000,basic,none,nyn,N,3,voice,N,0,0,0,2,0,0,2,3,2,"Budget range UGX 0–3,000: top of range used. Runyankore (nyn): main language of the Ankole coffee districts (Bushenyi, Ibanda, Mbarara, Ntungamo, Sheema); Rukiga is close"
